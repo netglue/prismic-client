@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bcb2afcf7716faa15ef574b7485bcb0c",
+    "content-hash": "2ee767ecdff17474ff20fe90546f11a9",
     "packages": [
         {
             "name": "laminas/laminas-escaper",
@@ -1262,16 +1262,16 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.23.6",
+            "version": "0.24.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "9d6650861a8028df77b1acff59f64075d9aa5861"
+                "reference": "fee44d169e878988a9224bd806e18b81e9c15412"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/9d6650861a8028df77b1acff59f64075d9aa5861",
-                "reference": "9d6650861a8028df77b1acff59f64075d9aa5861",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/fee44d169e878988a9224bd806e18b81e9c15412",
+                "reference": "fee44d169e878988a9224bd806e18b81e9c15412",
                 "shasum": ""
             },
             "require": {
@@ -1335,16 +1335,20 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.23.6"
+                "source": "https://github.com/boundwize/structarmed/tree/0.24.0"
             },
             "funding": [
                 {
                     "url": "https://github.com/samsonasik",
                     "type": "github"
+                },
+                {
+                    "url": "https://www.patreon.com/samsonasik",
+                    "type": "patreon"
                 }
             ],
-            "time": "2026-12-14T14:47:15+00:00",
-            "published-time": "2026-12-14T14:47:57+00:00"
+            "time": "2026-12-19T04:41:12+00:00",
+            "published-time": "2026-12-19T04:41:40+00:00"
         },
         {
             "name": "clue/stream-filter",
